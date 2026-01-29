@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Mini Message Board</title>
+  </head>
+  <body>
+    <header><%- include('header') %></header>
+    <main>
+      <form action="/new" method="POST" class="form">
+        <h3>Fill to send a message</h3>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="username" />
+        <label for="message">Your message</label>
+        <textarea id="message" name="text"></textarea>
+        <button>Send</button>
+      </form>
+    </main>
+    <footer><%- include('footer') %></footer>
+  </body>
+</html>

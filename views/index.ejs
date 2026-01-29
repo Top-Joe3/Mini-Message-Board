@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Mini Message Board</title>
+  </head>
+  <body>
+    <header><%- include('header')%></header>
+    <main>
+      <div class="cardbox">
+        <% messages.forEach((message, index) => {%>
+        <div class="card">
+          <p><%= message.user%></p>
+          <p><%= message.text%></p>
+          <p><%= message.added%></p>
+          <form action="/message/<%= index %>" method="GET">
+            <button type="submit">View</button>
+          </form>
+        </div>
+        <%})%>
+      </div>
+      <form action="/new" method="GET">
+        <button type="submit">Send a message</button>
+      </form>
+    </main>
+    <footer><%- include('footer')%></footer>
+  </body>
+</html>

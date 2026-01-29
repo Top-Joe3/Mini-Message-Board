@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/style.css" />
+    <title>Mini Message Board</title>
+  </head>
+  <body>
+    <header><%- include('header') %></header>
+    <main>
+      <div class="details">
+        <h1>Message detail</h1>
+        <div class="detailText">
+          <p><span>Sender:</span> <%= formattedMessage.user %></p>
+          <p><span>Message:</span> <%= formattedMessage.text %></p>
+          <p><span>Time:</span> <%= formattedMessage.added %></p>
+        </div>
+      </div>
+      <form action="/" method="GET">
+        <button type="submit">Go back</button>
+      </form>
+    </main>
+    <footer><%- include('footer') %></footer>
+  </body>
+</html>

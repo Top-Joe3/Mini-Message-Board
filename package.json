@@ -1,0 +1,23 @@
+{
+  "name": "mini-message-board",
+  "version": "1.0.0",
+  "description": "A theOdinProject to practice server side code with express",
+  "keywords": [
+    "web",
+    "backend",
+    "node",
+    "express",
+    "top"
+  ],
+  "license": "ISC",
+  "author": "Joseph Kwasi Ackumey",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1"
+  }
+}
