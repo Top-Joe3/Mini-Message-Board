@@ -25,4 +25,6 @@ app.use((req, res, next) => {
 app.use(customErrorMiddleWare);
 
 const PORT = process.env.PORT || 8080;
-app.listen(PORT);
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
